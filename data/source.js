@@ -100,8 +100,8 @@ function createMarioDossier() {
   "schemaVersion": 1,
   "name": "Mario Marcolongo",
   "canonicalUrl": "https://mariomarcolongo.com",
-  "reviewedAt": "2026-10-31",
-  "reviewScope": "Public positioning aligned on AI evaluation, information integrity and research; résumé titles, services and PDF names updated. Verified biomedical-diagram publication reuse added to the previously reviewed Wikimedia, consulting, technical-delivery and CV record; individual evidence retains its own dated review.",
+  "reviewedAt": "2026-12-21",
+  "reviewScope": "Passed Metropolia SQL and Relational Databases course (3 ECTS, 21 December 2026) added to the education and evidence records. Public positioning aligned on AI evaluation, information integrity and research; résumé titles, services and PDF names updated. Verified biomedical-diagram publication reuse added to the previously reviewed Wikimedia, consulting, technical-delivery and CV record; individual evidence retains its own dated review.",
   "outputs": PUBLIC_OUTPUTS,
   "credentials": [COPILOT_CREDENTIAL, ATLASSIAN_JSM_CREDENTIAL],
   "email": "me@mariomarcolongo.com",
@@ -357,10 +357,10 @@ function createMarioDossier() {
       "startDate": "2026-08",
       "endDate": null,
       "status": "open_uas_path_enrolled",
-      "description": "Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. English-taught studies; Python Programming: 3 ECTS, Pass (15 Sep 2026).",
-      "cvDescription": "Fully online degree-credit pathway toward a BEng; self-paced coursework and assessments. Python Programming: 3 ECTS, Pass (Sep 2026).",
+      "description": "Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. Python Programming and SQL and Relational Databases: 3 ECTS each, Pass (Sep, Dec 2026).",
+      "cvDescription": "Fully online degree-credit pathway toward a BEng; self-paced coursework and assessments. Python Programming and SQL and Relational Databases: 3 ECTS each, Pass (Sep and Dec 2026).",
       "programExtentECTS": 120,
-      "creditsAwarded": 3,
+      "creditsAwarded": 6,
       "degreeAwarded": false,
       "degreeProgrammeAdmitted": false,
       "expectedDegreeCompletion": null,
@@ -376,9 +376,22 @@ function createMarioDossier() {
           "transcriptDate": "2026-09-19",
           "observedAt": "2026-09-19",
           "sourceUrl": null
+        },
+        {
+          "name": "SQL and Relational Databases",
+          "transcriptName": "SQL and Relation Databases",
+          "code": "TT00CB01",
+          "creditsECTS": 3,
+          "grade": "Pass",
+          "assessedAt": "2026-12-21",
+          "sourceType": "user_supplied_institutional_transcript",
+          "transcriptDate": "2026-12-21",
+          "observedAt": "2026-12-21",
+          "sourceUrl": null
         }
       ],
-      "lastReviewedAt": "2026-09-19"
+      "studyRightEnd": "2030-07-30",
+      "lastReviewedAt": "2026-12-21"
     },
     {
       "institution": "University of Campania Luigi Vanvitelli",
@@ -728,6 +741,20 @@ function createMarioDossier() {
       "sourceOwner": "Metropolia University of Applied Sciences",
       "evidenceType": "user_supplied_institutional_transcript",
       "limitation": "Based on transcript text supplied by the student, dated 19 September 2026. The private transcript is not published. This is one completed course in a non-degree Open UAS pathway, not an awarded degree or proof of professional programming proficiency.",
+      "visibility": "public"
+    },
+    {
+      "id": "metropolia-sql-3ects",
+      "text": "SQL and Relational Databases (TT00CB01): 3 ECTS, Pass, assessed 21 December 2026.",
+      "engagementType": "open_uas_study",
+      "startDate": null,
+      "endDate": "2026-12-21",
+      "observedAt": "2026-12-21",
+      "lastReviewedAt": "2026-12-21",
+      "sourceUrl": null,
+      "sourceOwner": "Metropolia University of Applied Sciences",
+      "evidenceType": "user_supplied_institutional_transcript",
+      "limitation": "Based on transcript text supplied by the student, dated 21 December 2026. The private transcript is not published. This is one completed course in a non-degree Open UAS pathway, not an awarded degree or proof of professional database proficiency.",
       "visibility": "public"
     },
     {
@@ -1438,8 +1465,8 @@ function createMarioDossier() {
     "padua": [{ "label": "Marta Panzeri", "url": "https://dpss.unipd.it/en/node/239" }]
   },
   "cvSkills": {
-    "foundation": "Python fundamentals — Python Programming, 3 ECTS, Pass (Sep 2026).",
-    "currentStudy": "Continuing study in Python, SQL, systems and quantitative foundations.",
+    "foundation": "Python and SQL fundamentals (Metropolia coursework, Pass, 2026).",
+    "currentStudy": "Continuing study in programming, systems and quantitative foundations.",
     "demonstrated": {
       "default": "Literature search, data visualization, WordPress, structured metadata and accessible research procedures.",
       "technical": "Manual QA, regression and localisation testing, bug reports in GitHub Issues, browser DevTools, Terminal/npm, API/JSON checks, Xcode/iOS Simulator, WordPress and DNS/SSL.",
