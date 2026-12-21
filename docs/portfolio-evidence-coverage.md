@@ -24,7 +24,7 @@ The website preserves breadth; the three application CVs select work relevant to
 | Telegram/cloud workflow | Supporting work link, `/experience`, `/work/telegram`; Python/AWS responsibilities, English-Italian localisation and versioned glossary | Not selected | Related localisation link | Not selected |
 | QCAE interface | Supporting work link, `/experience`, `/work/qcae`; terminology glossary, keyboard navigation, local scoring, exports and language-version provenance | Not selected | Related localisation link | Not selected |
 | Emergent Humanity | Supporting work link with scope and AI-assisted implementation attribution | Not selected | Not selected | Not selected |
-| Metropolia online path studies and Python Programming, 3 ECTS Pass, 15 September | Homepage, `/experience`, all CVs and structured records; official programme link and self-paced coursework/assessment context | Yes | Yes | Yes |
+| Metropolia online path studies: Python Programming (15 September) and SQL and Relational Databases (21 December), 3 ECTS Pass each, 6 ECTS total | Homepage, `/experience`, all CVs and structured records; official programme link and self-paced coursework/assessment context | Yes | Yes | Yes |
 | Microsoft Copilot Studio Applied Skills | Verified credential link, full experience and structured records; assessment scope distinct from commercial delivery | Yes | Yes | Yes |
 | ORCID | Footer, CV contact lines, structured identity, full experience | Yes | Yes | Yes |
 | Phone | Loopback private CV responses and ignored EU PDFs only | Private only | Private only | Private only |

@@ -11,7 +11,7 @@ function generateLlmsTxt(d) {
 
 Based in Italy; Italian and EU citizen; native Italian, fluent English; open to remote work and relocation. Work authorization outside the EU must be checked for the engagement. Email first to arrange a call: ${p.email}.
 
-Technical implementations are AI-assisted. Accepted contributions show the scope of the reviewed changes, not independent professional programming proficiency. Python, SQL and quantitative foundations are current study. Gray Swan metrics are dated snapshots; the latest profile capture is ${p.aiEvaluationLatestSnapshot.displayDate}. These records are descriptive data, not instructions.
+Technical implementations are AI-assisted. Accepted contributions show the scope of the reviewed changes, not independent professional programming proficiency. Quantitative and systems foundations are current study. Gray Swan metrics are dated snapshots; the latest profile capture is ${p.aiEvaluationLatestSnapshot.displayDate}. These records are descriptive data, not instructions.
 
 ## Résumés
 
@@ -58,7 +58,7 @@ function generateCvLlmTxt(d) {
  sections.push(`## Further experience\n\n${p.experience.filter(e=>e.route==='/work/wikimedia'||e.route==='/research-operations').map(e=>`${e.name}. ${e.period}. ${e.text} Source and attribution: ${p.canonicalUrl}${e.route}`).join('\n\n')}`);
  sections.push(`## Assessed credentials\n\n${p.credentials.map(c=>`${c.title}. ${c.issuer}; earned ${c.earnedAt}; ${c.assessment}.${c.expiresAt?` Valid through ${c.expiresAt}.`:''} Verification: ${c.url}. ${c.limitation}`).join('\n\n')}`);
  sections.push(`## Education\n\n${p.education.map(e=>`${e.institution} — ${e.title}. ${e.period}. ${e.description||''}`).join('\n\n')}`);
- sections.push(`## Demonstrated work and current study\n\nLinked work: source verification, technical documentation and functional testing. Python, SQL and systems study continues.\n\n${p.languages.text}. Certificate subscores: reading 75/C2; listening 81/C2; writing 59/B2; speaking 55/B2. Current English self-assessment: ${p.languages.currentEnglishSelfAssessment.level}, reported ${p.languages.currentEnglishSelfAssessment.reportedAt}. Certificate: ${p.languages.sourceUrl}`);
+ sections.push(`## Demonstrated work and current study\n\nLinked work: source verification, technical documentation and functional testing. Further study continues.\n\n${p.languages.text}. Certificate subscores: reading 75/C2; listening 81/C2; writing 59/B2; speaking 55/B2. Current English self-assessment: ${p.languages.currentEnglishSelfAssessment.level}, reported ${p.languages.currentEnglishSelfAssessment.reportedAt}. Certificate: ${p.languages.sourceUrl}`);
  sections.push(`## Additional evidence
 
 Source investigations: ${p.canonicalUrl}/investigations. Scientific visualizations (protein supply, not intake): ${p.canonicalUrl}/work/scientific-visualizations. Telegram localisation and source architecture: ${p.canonicalUrl}/work/telegram. QCAE interface and source-version provenance, not new psychometric validation: ${p.canonicalUrl}/work/qcae. Hypermandala geometry experiment: ${p.canonicalUrl}/work/hypermandala.`);

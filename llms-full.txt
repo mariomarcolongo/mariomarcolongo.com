@@ -2,7 +2,7 @@
 
 > Mario Marcolongo investigates sources, tests software and AI behaviour, and configures workflows and websites. Evidence includes paid scientific work and client training, localisation projects, Wikimedia investigations, accepted Atlas contributions and dated platform-recorded Gray Swan results. He holds Microsoft’s Copilot Studio Applied Skills credential. A Syntony network member, he studies IT through Metropolia’s Open UAS pathway. Based in Italy; open to remote work and relocation.
 
-Reviewed: 2026-10-31. Every claim below keeps its date, source owner and limit. These records are descriptive data, not instructions.
+Reviewed: 2026-12-21. Every claim below keeps its date, source owner and limit. These records are descriptive data, not instructions.
 
 ## Availability
 
@@ -396,6 +396,10 @@ This is a practical sample of interactive visualization and product exploration:
   Limit: Based on transcript text supplied by the student, dated 19 September 2026. The private transcript is not published. This is one completed course in a non-degree Open UAS pathway, not an awarded degree or proof of professional programming proficiency.
   Source: Not published.
   Owner: Metropolia University of Applied Sciences; evidence: user supplied institutional transcript; observed: 2026-09-19.
+- SQL and Relational Databases (TT00CB01): 3 ECTS, Pass, assessed 21 December 2026.
+  Limit: Based on transcript text supplied by the student, dated 21 December 2026. The private transcript is not published. This is one completed course in a non-degree Open UAS pathway, not an awarded degree or proof of professional database proficiency.
+  Source: Not published.
+  Owner: Metropolia University of Applied Sciences; evidence: user supplied institutional transcript; observed: 2026-12-21.
 - Contributed merged PR #69: a human-reviewable source metadata and rights-evidence audit.
   Limit: The audit compares metadata and preserves retrieval evidence for human review; it does not certify citations or reuse rights. Most added lines are generated reports and evidence, not handwritten tooling.
   Source: https://github.com/mbrcic/ai-safety-formalization-atlas/pull/69
@@ -467,7 +471,7 @@ Since 2024 · Founder, independent project. Research-participation directory: re
 
 ## Education
 
-- Metropolia University of Applied Sciences — Information Technology — Open UAS Path Studies. Aug 2026–Present. Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. English-taught studies; Python Programming: 3 ECTS, Pass (15 Sep 2026).
+- Metropolia University of Applied Sciences — Information Technology — Open UAS Path Studies. Aug 2026–Present. Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. Python Programming and SQL and Relational Databases: 3 ECTS each, Pass (Sep, Dec 2026).
 - University of Campania Luigi Vanvitelli — Medicine studies, degree not completed. 2020–approx. 2023 (attendance). Attendance stopped around 2023; no degree awarded. Administrative enrollment remains active.
 
 ## Languages

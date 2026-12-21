@@ -95,13 +95,13 @@ Atlassian Credentialed in JSM Fundamentals with AI. Atlassian; earned 2026-10-24
 
 ## Education
 
-Metropolia University of Applied Sciences — Information Technology — Open UAS Path Studies. Aug 2026–Present. Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. English-taught studies; Python Programming: 3 ECTS, Pass (15 Sep 2026).
+Metropolia University of Applied Sciences — Information Technology — Open UAS Path Studies. Aug 2026–Present. Fully online degree-credit pathway toward a Bachelor of Engineering in Information Technology, with self-paced coursework and assessments. Python Programming and SQL and Relational Databases: 3 ECTS each, Pass (Sep, Dec 2026).
 
 University of Campania Luigi Vanvitelli — Medicine studies, degree not completed. 2020–approx. 2023 (attendance). Attendance stopped around 2023; no degree awarded. Administrative enrollment remains active.
 
 ## Demonstrated work and current study
 
-Linked work: source verification, technical documentation and functional testing. Python, SQL and systems study continues.
+Linked work: source verification, technical documentation and functional testing. Further study continues.
 
 Italian native · English: EF SET C1 overall, 68/100 (Mar 2024). Certificate subscores: reading 75/C2; listening 81/C2; writing 59/B2; speaking 55/B2. Current English self-assessment: C1, reported 2026-10-01. Certificate: https://cert.efset.org/jHk84h
 
@@ -115,4 +115,4 @@ Résumés: https://mariomarcolongo.com/cv https://mariomarcolongo.com/cv-technic
 
 Email: me@mariomarcolongo.com. ORCID: https://orcid.org/0000-0003-2846-7115 Experience: https://mariomarcolongo.com/experience GitHub: https://github.com/mariomarcolongo LinkedIn: https://www.linkedin.com/in/mario-marcolongo Italy/EU citizen; US work authorization not established.
 
-Reviewed: 2026-10-31; evidence retains individual dates/limitations.
+Reviewed: 2026-12-21; evidence retains individual dates/limitations.
