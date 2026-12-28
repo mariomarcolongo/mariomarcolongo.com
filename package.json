@@ -1,0 +1,37 @@
+{
+  "name": "mariomarcolongo",
+  "version": "2026.07.29",
+  "private": true,
+  "description": "Research and technical operations portfolio with three source-backed application r\u00e9sum\u00e9s",
+  "scripts": {
+    "lint": "node scripts/check-stale-strings.js",
+    "dev": "node scripts/check-stale-strings.js && node scripts/generate-llm-dossiers.js && astro dev",
+    "build": "npm run lint && node scripts/verify-public-routing.mjs && npm run verify:vite-interop && node scripts/generate-llm-dossiers.js && node scripts/generate-agent-discovery.mjs && npm run verify:agent && astro build && node scripts/postbuild.js && node scripts/verify-dist.js && node scripts/verify-structured-data.js && node scripts/verify-seo.js && npm run verify:outputs",
+    "deploy": "npm run build && npm run verify:render && npx wrangler pages deploy dist --project-name=mariomarcolongo-pages",
+    "preview": "node scripts/private-preview.js",
+    "preview:public": "astro preview",
+    "generate:llms": "node scripts/generate-llm-dossiers.js",
+    "generate:favicons": "node scripts/generate-favicons.js",
+    "cv:custom": "node scripts/generate-custom-cv.js",
+    "pdf:cv": "node scripts/generate-cv-pdf.js",
+    "pdf:resume": "node scripts/generate-resume-pdf.js",
+    "pdf": "node scripts/generate-cv-pdf.js",
+    "verify:dist": "node scripts/verify-dist.js && node scripts/verify-structured-data.js && node scripts/verify-seo.js && npm run verify:outputs",
+    "verify:seo": "node scripts/verify-seo.js",
+    "verify:vite-interop": "node scripts/verify-vite-interop.mjs",
+    "verify:structured-data": "node scripts/verify-structured-data.js",
+    "verify:outputs": "node scripts/verify-outputs.js",
+    "verify:public-routing": "node scripts/verify-public-routing.mjs",
+    "verify:render": "node scripts/verify-rendering.js",
+    "verify:live": "node scripts/verify-live-release.js",
+    "verify:agent": "node scripts/verify-agent-service.mjs"
+  },
+  "author": "Mario Marcolongo <me@mariomarcolongo.com>",
+  "devDependencies": {
+    "astro": "^7.2.8",
+    "pdf-lib": "^1.17.1",
+    "puppeteer": "^25.3.0",
+    "turndown": "^7.2.4",
+    "wrangler": "^4.131.1"
+  }
+}

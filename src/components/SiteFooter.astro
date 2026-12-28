@@ -1,0 +1,17 @@
+---
+import EmailLink from './EmailLink.astro';
+import D from '../../data/source.js';
+const P=D.presence;
+const reviewed=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(P.reviewedAt));
+---
+<footer class="site-footer">
+<p class="footer-name">Mario Marcolongo</p>
+<p class="footer-links"><EmailLink>Email</EmailLink><a rel="me" href={P.github}>GitHub</a><a rel="me" href={P.linkedin}>LinkedIn</a><a rel="me" href={P.malt}>Malt</a><a rel="me" href={P.orcidUrl}>ORCID</a></p>
+<p class="footer-links"><a href="/evidence">Evidence index</a><a href="/evidence#research-profiles-title">Research profiles</a><a href="/llms.txt">Text index</a><a href="/profile.json">Structured profile</a></p>
+<p>Reviewed {reviewed}.</p>
+<details><summary>Short profile</summary><p id="short-profile">{P.machineSummary}</p><button id="copy-profile" type="button" hidden>Copy short profile</button><span id="copy-status" role="status" aria-live="polite"></span></details>
+</footer>
+<script>
+const copy=document.querySelector<HTMLButtonElement>('#copy-profile');
+if(copy){copy.hidden=false;copy.addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText(document.querySelector('#short-profile')?.textContent||'');copy.textContent='Copied';if(status)status.textContent=' Profile copied.';setTimeout(()=>{copy.textContent='Copy short profile';if(status)status.textContent='';},2000);}catch{if(status)status.textContent=' Select and copy the profile text above.';}});}
+</script>

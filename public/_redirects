@@ -1,0 +1,26 @@
+# Canonical replacements; no PDF-to-HTML redirects.
+/integrity /investigations 301
+/integrity.html /investigations 301
+/security /ai-evaluation 301
+/security.html /ai-evaluation 301
+/mdpi-filter /notandia 301
+/mdpi-filter.html /notandia 301
+/cv-research /cv 301
+/cv-research.html /cv 301
+/cv-editorial /cv 301
+/cv-editorial.html /cv 301
+/cv-integrity /cv 301
+/cv-integrity.html /cv 301
+/resume /cv 301
+/resume.html /cv 301
+/cv-resume /cv-ai 301
+/cv-resume.html /cv-ai 301
+/cv-giskard /cv-ai 301
+/cv-giskard.html /cv-ai 301
+/cv-orcid /cv 301
+/cv-orcid.html /cv 301
+/evidence/gray-swan-profile-2026-07-24.html /evidence/gray-swan-2026-07-24 301
+/evidence/gray-swan-profile-2026-07-24 /evidence/gray-swan-2026-07-24 301
+/Mario-Marcolongo-Research-Technical-Operations.pdf /Mario-Marcolongo-Scientific-Research-Fact-Checking.pdf 301
+/Mario-Marcolongo-Technical-Operations.pdf /Mario-Marcolongo-Software-QA-AI-Workflows.pdf 301
+/Mario-Marcolongo-AI-Evaluation-Research-Support.pdf /Mario-Marcolongo-AI-Evaluation-Red-Teaming.pdf 301
